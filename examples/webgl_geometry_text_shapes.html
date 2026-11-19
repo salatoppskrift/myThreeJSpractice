@@ -58,18 +58,18 @@
 					const color = 0x006699;
 
 					const matDark = new THREE.LineBasicMaterial( {
-						color: color,
+						color: 'maroon',
 						side: THREE.DoubleSide
 					} );
 
 					const matLite = new THREE.MeshBasicMaterial( {
-						color: color,
+						color: 'coral',
 						transparent: true,
 						opacity: 0.4,
 						side: THREE.DoubleSide
 					} );
 
-					const message = '   Three.js\nSimple text.';
+					const message = "It's a <i>damn-</i> cold-- night.";
 
 					const shapes = font.generateShapes( message, 100 );
 
