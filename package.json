@@ -114,5 +114,8 @@
   "allowScripts": {
     "puppeteer": true,
     "fsevents": true
+  },
+  "dependencies": {
+    "three": "^0.187.0"
   }
 }

@@ -279,6 +279,9 @@
 				renderer.shadowMap.enabled = params.shadows;
 				bulbLight.castShadow = params.shadows;
 
+				// camera.position.x += 0.002;
+				// camera.rotation.y += 0.0005;
+
 				if ( params.shadows !== previousShadowMap ) {
 
 					ballMat.needsUpdate = true;
